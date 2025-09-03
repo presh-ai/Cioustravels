@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cious Travels</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="images/logo.png" alt="Cious Travels Logo" class="logo" />
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#payment">Payment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <img src="images/hero.jpg" alt="Travel Hero Image" class="hero-img" />
+    <div class="hero-text">
+      <h1>Welcome to Cious Travels</h1>
+      <p>Making every journey unforgettable.</p>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking">
+    <h2>Book Your Trip</h2>
+    <form name="booking" method="POST" data-netlify="true">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="destination">Destination</label>
+      <input type="text" id="destination" name="destination" required />
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="form-message" class="hidden">Thank you! Your booking has been submitted.</p>
+  </section>
+
+  <!-- Payment Section -->
+  <section id="payment">
+    <h2>Make a Payment</h2>
+    <form id="paymentForm">
+      <label for="email-address">Email Address</label>
+      <input type="email" id="email-address" required />
+
+      <label for="amount">Amount</label>
+      <input type="number" id="amount" required />
+
+      <button type="submit">Pay with Paystack</button>
+    </form>
+  </section>
+
+  <!-- Message from the CEO -->
+  <section class="ceo-message">
+    <h2>Message from the CEO</h2>
+    <p>
+      At Cious Travels, our passion is to create unforgettable travel experiences.  
+      We believe that every journey tells a story, and our mission is to make your story unique, stress-free, and memorable.  
+      Whether you’re traveling for leisure, adventure, or business, our team is here to guide you every step of the way.
+    </p>
+    <p class="ceo-signature">
+      <em>Aloy-Igwe Precious</em><br>
+      CEO, Cious Travels
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Cious Travels. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
